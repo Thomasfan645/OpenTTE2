@@ -18,7 +18,8 @@ dates:
 
 
 liveries:
-  - name: GWR Green
+  - name: GWR Green (BRtrains)
+  - name: GWR Green (TTTE)
 
 additional_text:
   - Based on GWR 5700 class 0-6-0PT
