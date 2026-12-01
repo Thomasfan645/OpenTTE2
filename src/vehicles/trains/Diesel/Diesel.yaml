@@ -18,7 +18,8 @@ dates:
 
 
 liveries:
-  - name: Black
+  - name: Black (BRtrains)
+  - name: Black (TTTE)
 
 additional_text:
   - Based on BR Class 08
