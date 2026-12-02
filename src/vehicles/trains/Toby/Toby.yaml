@@ -29,7 +29,7 @@ profiles:
         livery: Wood
   - identifier: WITH_TRUCKS
     name: Toby + Trucks + Henrietta
-    formation: Toby + Annie & Clarabel
+    formation: Toby + trucks + Henrietta
     sprite_group: DEFAULT
     types: [TRAM]
     articulated_parts:
