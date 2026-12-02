@@ -19,6 +19,33 @@ dates:
 profiles:
   - identifier: DEFAULT # An internal identifier used for matching with liveries
     types: [TRAM, TRAIN]
+  - identifier: WITH_TRUCKS
+    name: Mavis + Trucks
+    formation: Mavis + trucks
+    sprite_group: DEFAULT
+    types: [TRAM]
+    articulated_parts:
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Truck
+        livery: Grey
+      - vehicle: Brakevan
+        livery: Black
+
 
 liveries:
   - name: Black
