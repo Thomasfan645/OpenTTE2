@@ -1,6 +1,6 @@
 info:
   identifier: Class40 # Unique indentifier for the class, used as a code reference
-  name: class 40 the large diesel
+  name: Class 40 the large diesel
   
 stats:
   vehicle_type: TRAIN
@@ -19,6 +19,7 @@ dates:
 
 liveries:
   - name: Green
+  - name: 2 tone Green
 
 additional_text:
   - Based on English Electric class 40
