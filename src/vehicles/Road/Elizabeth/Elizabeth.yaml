@@ -5,7 +5,7 @@ info:
 stats:
   vehicle_type: ROAD
   train_type: MULTIPLE_UNIT
-  power_type: DIESEL
+  power_type: STEAM
   power: 200
   tractive_effort: 20
   weight: 10
