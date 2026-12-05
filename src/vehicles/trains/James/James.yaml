@@ -21,11 +21,11 @@ liveries:
   - name: Red
 
 additional_text:
-  - Based on Furness Railway D5 0-6-0 # This is canon for the OpenTTE newGRF, and no argument will be taken
+  - Based on L&YR Class 28 0-6-0 # This is canon for the OpenTTE newGRF, and no argument will be taken
 
 special_tags:
   - operator/NWR
-  - whyte/0-6-0 # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
+  - whyte/2-6-0 # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
   - NWR/5 # Optional for trains with a known number (eg "number/1" for Thomas)
 
 # All TTE2 vehicles remain available indefinitely.
