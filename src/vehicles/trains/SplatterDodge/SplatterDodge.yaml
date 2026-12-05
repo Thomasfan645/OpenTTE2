@@ -1,0 +1,36 @@
+info:
+  identifier: diesel # Unique indentifier for the class, used as a code reference
+  name: Diesel
+
+stats:
+  vehicle_type: TRAIN
+  train_type: LOCOMOTIVE
+  power_type: DIESEL
+  power: 350
+  tractive_effort: 155.7
+  weight: 57.1
+  speed: 40
+  num_vehicles: 1
+
+cargo: none
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: Splatter (Purple and Grey) (BRtrains)
+  - name: Dodge (Green and Grey) (BRtrains)
+  - name: Splatter (purple and Grey) (TTTE)
+  - name: Dodge (Green and Grey) (TTTE)
+
+additional_text:
+  - Based on BR Class 08
+  - Actually it's, uh, Splatter.
+  -And, and, Dodge.
+
+special_tags:
+  - operator/Diesel 10
+  - whyte/0-6-0DE # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
+
+# All TTE2 vehicles remain available indefinitely.
+model_life: 0
