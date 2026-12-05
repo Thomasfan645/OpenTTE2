@@ -1,0 +1,33 @@
+info:
+  identifier: Caroline # Unique indentifier for the class, used as a code reference
+  name: Caroline the Car
+
+stats:
+  vehicle_type: ROAD
+  train_type: MULTIPLE_UNIT
+  power_type: DIESEL
+  power: 50
+  tractive_effort: 40
+  weight: 1
+  speed: 20
+  num_vehicles: 1
+  capacity: 4
+
+cargo: [CC_PASSENGERS]
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: Red
+
+additional_text:
+  - 1926 Morris Oxford Bullnose saloon
+  - And every time I laugh, it's for you too
+
+special_tags:
+  - operator/The Elsbridge Cricket Club
+  - Drivetrain/4x2 # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
+
+# All TTE2 vehicles remain available indefinitely.
+model_life: 0
