@@ -14,10 +14,10 @@ dates:
 
 
 liveries:
-  - name: black
-  - name: white
-  - name: tan
+  - name: Tan
   - name: Brown
+  - name: Black
+  - name: White
 
 additional_text:
   - Based on 10 ton salt wagons
