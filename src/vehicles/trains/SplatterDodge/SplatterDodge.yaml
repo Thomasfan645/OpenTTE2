@@ -1,6 +1,6 @@
 info:
-  identifier: diesel # Unique indentifier for the class, used as a code reference
-  name: Diesel
+  identifier: SplatterDodge # Unique indentifier for the class, used as a code reference
+  name: Splatter and Dodge
 
 stats:
   vehicle_type: TRAIN
