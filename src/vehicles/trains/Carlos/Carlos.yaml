@@ -7,8 +7,8 @@ stats:
   train_type: LOCOMOTIVE
   power_type: STEAM
   power: 700
-  tractive_effort: 	118.3
-  weight: 87.3 
+  tractive_effort: 118.3
+  weight: 87.3
   speed: 36
   num_vehicles: 2
 

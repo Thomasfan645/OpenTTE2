@@ -1,5 +1,6 @@
 project:
   name: OpenTTE2
+  slug: thomas-the-tank-engine
   build: True
   docs: true
   grf_folder: src/grf

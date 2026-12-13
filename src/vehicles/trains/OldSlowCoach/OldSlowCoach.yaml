@@ -1,6 +1,6 @@
 info:
   identifier: OldSlowCoach # Unique indentifier for the class, used as a code reference
-  name: Old Slow Coach 
+  name: Old Slow Coach
 
 stats:
   vehicle_type: TRAIN

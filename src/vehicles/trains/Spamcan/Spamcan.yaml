@@ -1,7 +1,6 @@
 info:
   identifier: Spamcan # Unique indentifier for the class, used as a code reference
   name: D199 the Spamcan
-  
 stats:
   vehicle_type: TRAIN
   train_type: LOCOMOTIVE

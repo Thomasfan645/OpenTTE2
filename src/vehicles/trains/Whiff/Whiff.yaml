@@ -7,8 +7,8 @@ stats:
   train_type: LOCOMOTIVE
   power_type: STEAM
   power: 350
-  tractive_effort: 28.4 
-  weight: 44.10 
+  tractive_effort: 28.4
+  weight: 44.10
   speed: 55
   num_vehicles: 1
 
@@ -22,7 +22,6 @@ liveries:
 
 additional_text:
   - Based on NER No. 66 "Aerolite" 2-2-4T
-  - 
 
 special_tags:
   - operator/NWR
