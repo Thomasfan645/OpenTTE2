@@ -1,0 +1,30 @@
+info:
+  identifier: Balloon # Unique indentifier for the class, used as a code reference
+  name: The Hot Air Balloon
+
+stats:
+  vehicle_type: PLANE
+  Helicopter: 1
+  power_type: GASOLINE
+  power: 10
+  tractive_effort: #is this even needed
+  weight: 3
+  speed: 20
+  num_vehicles: 1
+
+cargo: none
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: Red
+
+additional_text:
+  - Based on generic hot air balloons
+
+special_tags:
+  - operator/tiger Moth's pilot
+  - whyte/0-0-0
+
+model_life: 0
