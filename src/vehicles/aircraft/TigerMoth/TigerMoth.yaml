@@ -1,0 +1,30 @@
+info:
+  identifier: TigerMoth # Unique indentifier for the class, used as a code reference
+  name: Tiger Moth the Bi-Plane
+
+stats:
+  vehicle_type: PLANE
+  Helicopter: 0
+  power_type: GASOLINE
+  power: 700
+  tractive_effort: #is this even needed
+  weight: 59.9
+  speed: 120
+  num_vehicles: 1
+
+cargo: none
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: Yellow and Red
+
+additional_text:
+  - Based on Nieuport 17 C.1 biplane
+
+special_tags:
+  - operator/Dryaw Airfield
+  - whyte/2-0-1P
+
+model_life: 0
