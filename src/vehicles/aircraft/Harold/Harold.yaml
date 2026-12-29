@@ -4,6 +4,7 @@ info:
 
 stats:
   vehicle_type: PLANE
+  Helicopter: 1
   power_type: GASOLINE
   power: 700
   tractive_effort: #is this even needed
