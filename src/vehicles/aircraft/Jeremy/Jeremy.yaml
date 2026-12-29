@@ -1,0 +1,30 @@
+info:
+  identifier: Jeremy # Unique indentifier for the class, used as a code reference
+  name: Jeremy The Jet Plane
+
+stats:
+  vehicle_type: PLANE
+  Helecopter: 0
+  power_type: GASOLINE
+  power: 700
+  tractive_effort: #is this even needed
+  weight: 59.9
+  speed: 630
+  num_vehicles: 1
+
+cargo: none
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: white
+
+additional_text:
+  - Based on BAC One-Eleven RomBac-one jet plane
+
+special_tags:
+  - operator/Sodor Airport
+  - whyte/2-0-4J
+
+model_life: 0
