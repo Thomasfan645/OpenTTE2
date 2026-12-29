@@ -7,12 +7,13 @@ stats:
   Helecopter: 0
   power_type: GASOLINE
   power: 700
+  Capacity: 60
   tractive_effort: #is this even needed
   weight: 59.9
   speed: 630
   num_vehicles: 1
 
-cargo: none
+cargo: [CC_PASSENGERS]
 dates:
   introduction_date: 1
 
