@@ -26,7 +26,7 @@ additional_text:
   - Do you mind?! I'm trying to sleep!
 
 special_tags:
-  - operator/Sentinel DG4 steam lorry
+  - operator/Sodor Construction Company
   - Drivetrain/4x2 # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
 
 # All TTE2 vehicles remain available indefinitely.
