@@ -1,0 +1,33 @@
+info:
+  identifier: Bulgy # Unique indentifier for the class, used as a code reference
+  name: Bulgy The Double Decker Bus
+
+stats:
+  vehicle_type: ROAD
+  train_type: MULTIPLE_UNIT
+  power_type: DIESEL
+  power: 200
+  tractive_effort: 20
+  weight: 10
+  speed: 60
+  num_vehicles: 1
+  capacity: 40
+
+cargo: [CC_PASSENGERS]
+dates:
+  introduction_date: 1
+
+
+liveries:
+  - name: Red
+
+additional_text:
+  - Based on AEC Regent V double-decker bus
+  - Free the Roads!
+
+special_tags:
+  - operator/Sodor Roadways
+  - Drivetrain/4x2 # Optional for trains with a known Whyte notation (eg "whyte/0-6-0T" for Thomas)
+
+# All TTE2 vehicles remain available indefinitely.
+model_life: 0
